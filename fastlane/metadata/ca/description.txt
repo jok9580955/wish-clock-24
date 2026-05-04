@@ -1,0 +1,5 @@
+Rellotge desitjos: jo 24h t'ajuda a capturar un desig, afegir un selfie o una prova de vídeo i iniciar un compte enrere de 24 hores. Quan s'acabi el temps, torna per escriure el resultat i arxivar el moment per al teu futur.
+
+Inclou el temporitzador de desitjos actiu, l'arxiu de desitjos, el qüestionari de personalitat, recordatoris locals, proves de mitjans, compartir text i indicacions de reflexió. Els desitjos, les fotos, els vídeos i les respostes es mantenen al dispositiu.
+
+Aquesta és una aplicació gratuïta sense compres a l'aplicació. El preu i la disponibilitat es configuren a App Store Connect.

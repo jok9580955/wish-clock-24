@@ -1,0 +1,5 @@
+Horloge de voeux: moi 24h vous aide à capturer un souhait, à ajouter un selfie ou une preuve vidéo et à démarrer un compte à rebours ciblé de 24 heures. Une fois le temps écoulé, revenez écrire le résultat et archivez le moment pour votre futur moi.
+
+Comprend le minuteur de souhaits actif, les archives de souhaits, le questionnaire de personnalité, les rappels locaux, les preuves médiatiques, le texte de partage et les invites de réflexion. Les souhaits, photos, vidéos et réponses restent sur l'appareil.
+
+Il s'agit d'une application gratuite sans achats intégrés. Le prix et la disponibilité sont configurés dans App Store Connect.

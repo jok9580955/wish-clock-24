@@ -1,0 +1,5 @@
+Relógio dos desejos: eu 24h ajuda você a capturar um desejo, adicionar uma selfie ou prova de vídeo e iniciar uma contagem regressiva focada de 24 horas. Quando o tempo acabar, volte para escrever o resultado e arquivar o momento para o seu eu futuro.
+
+Inclui o cronômetro de desejos ativos, arquivo de desejos, questionário de personalidade, lembretes locais, evidências de mídia, compartilhamento de texto e prompts de reflexão. Desejos, fotos, vídeos e respostas permanecem no dispositivo.
+
+Este é um aplicativo gratuito sem compras no aplicativo. Preço e disponibilidade são configurados no App Store Connect.

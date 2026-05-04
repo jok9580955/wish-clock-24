@@ -1,0 +1,5 @@
+Ønskeur: mig om 24t hjælper dig med at indfange et ønske, tilføje en selfie eller videobevis og starte en fokuseret 24-timers nedtælling. Når tiden er gået, vend tilbage for at skrive resultatet og arkivere øjeblikket for dit fremtidige jeg.
+
+Inkluderer den aktive ønsketimer, ønskearkiv, personlighedsspørgeskema, lokale påmindelser, mediebeviser, del tekst og refleksionsprompter. Ønsker, billeder, videoer og svar forbliver på enheden.
+
+Dette er en gratis app uden køb i appen. Pris og tilgængelighed er konfigureret i App Store Connect.

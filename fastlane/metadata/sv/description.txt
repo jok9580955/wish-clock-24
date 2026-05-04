@@ -1,0 +1,5 @@
+Önskeklocka: jag om 24h hjälper dig att fånga en önskan, lägga till en selfie eller videobevis och starta en fokuserad 24-timmarsnedräkning. När tiden är ute, återvänd för att skriva resultatet och arkivera ögonblicket för ditt framtida jag.
+
+Inkluderar den aktiva önsketimern, önskearkivet, personlighetsfrågeformuläret, lokala påminnelser, mediabevis, dela text och reflektionsuppmaningar. Önskemål, foton, videor och svar finns kvar på enheten.
+
+Detta är en gratis app utan köp i appen. Pris och tillgänglighet konfigureras i App Store Connect.

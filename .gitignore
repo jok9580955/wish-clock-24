@@ -1,0 +1,13 @@
+DerivedData/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+fastlane/AuthKey_*.p8
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.html
+fastlane/screenshots/**/*.log
+.env
+.env.*
+.translation_cache.json

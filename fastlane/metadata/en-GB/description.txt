@@ -1,0 +1,5 @@
+Wish Clock: 24h Self helps you capture one wish, add a selfie or video proof, and start a focused 24-hour countdown. When time is up, return to write the outcome and archive the moment for your future self.
+
+Includes the active wish timer, wish archive, personality questionnaire, local reminders, media evidence, share text, and reflection prompts. Wishes, photos, videos, and answers stay on device.
+
+This is a free app with no in-app purchases. Price and availability are configured in App Store Connect.

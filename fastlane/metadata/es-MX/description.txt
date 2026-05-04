@@ -1,0 +1,5 @@
+Reloj de deseos: yo 24h te ayuda a capturar un deseo, agregar una selfie o una prueba de video y comenzar una cuenta regresiva enfocada de 24 horas. Cuando se acabe el tiempo, vuelve a escribir el resultado y archiva el momento para tu yo futuro.
+
+Incluye el cronómetro de deseos activo, el archivo de deseos, el cuestionario de personalidad, recordatorios locales, evidencia de los medios, texto para compartir e indicaciones de reflexión. Los deseos, fotos, videos y respuestas permanecen en el dispositivo.
+
+Esta es una aplicación gratuita sin compras dentro de la aplicación. El precio y la disponibilidad se configuran en App Store Connect.

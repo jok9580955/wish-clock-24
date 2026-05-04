@@ -1,0 +1,5 @@
+Ønskeklokke: meg om 24t hjelper deg med å fange ett ønske, legge til en selfie eller videobevis og starte en fokusert 24-timers nedtelling. Når tiden er ute, gå tilbake for å skrive resultatet og arkivere øyeblikket for ditt fremtidige jeg.
+
+Inkluderer den aktive ønsketimeren, ønskearkivet, personlighetsspørreskjemaet, lokale påminnelser, mediebevis, dele tekst og refleksjonsoppfordringer. Ønsker, bilder, videoer og svar forblir på enheten.
+
+Dette er en gratis app uten kjøp i appen. Pris og tilgjengelighet er konfigurert i App Store Connect.

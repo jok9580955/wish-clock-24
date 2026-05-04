@@ -1,0 +1,1441 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rellotge desitjos: jo 24h"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodiny přání: já za 24 h"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ønskeur: mig om 24t"
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wunschuhr: Ich in 24h"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρολόι ευχών: εγώ 24ω"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reloj de deseos: yo 24h"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reloj de deseos: yo 24h"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toivekello: minä 24h"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horloge de voeux: moi 24h"
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horloge de voeux: moi 24h"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שעון המשאלות: אני בעוד 24ש"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इच्छा घड़ी: 24 घंटे बाद मैं"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sat želja: ja za 24h"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kívánságóra: én 24 óra"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jam Harapan: Aku 24 jam"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orologio desideri: io 24h"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願い時計-24時間後の自分"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "소원시계-24시간 후의 나"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jam Hajat: Saya 24j"
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wensklok: ik over 24u"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ønskeklokke: meg om 24t"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zegar życzeń: ja za 24h"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relógio dos desejos: eu 24h"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relógio dos desejos: eu 24h"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ceasul dorinței: eu 24h"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Часы желаний: я через 24ч"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodiny prianí: ja o 24 h"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önskeklocka: jag om 24h"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "นาฬิกาคำขอ: ฉันใน 24ชม"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dilek Saati: 24s Sonra Ben"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Годинник бажань: я за 24г"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng hồ ước: tôi sau 24h"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願望時鐘-遇見24小時後的自己"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "愿望时钟-遇见24小时后的自己"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願望時鐘-遇見24小時後的自己"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rellotge desitjos: jo 24h"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodiny přání: já za 24 h"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ønskeur: mig om 24t"
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wunschuhr: Ich in 24h"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρολόι ευχών: εγώ 24ω"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reloj de deseos: yo 24h"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reloj de deseos: yo 24h"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toivekello: minä 24h"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horloge de voeux: moi 24h"
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horloge de voeux: moi 24h"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שעון המשאלות: אני בעוד 24ש"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इच्छा घड़ी: 24 घंटे बाद मैं"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sat želja: ja za 24h"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kívánságóra: én 24 óra"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jam Harapan: Aku 24 jam"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orologio desideri: io 24h"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願い時計-24時間後の自分"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "소원시계-24시간 후의 나"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jam Hajat: Saya 24j"
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wensklok: ik over 24u"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ønskeklokke: meg om 24t"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zegar życzeń: ja za 24h"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relógio dos desejos: eu 24h"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relógio dos desejos: eu 24h"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ceasul dorinței: eu 24h"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Часы желаний: я через 24ч"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodiny prianí: ja o 24 h"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önskeklocka: jag om 24h"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "นาฬิกาคำขอ: ฉันใน 24ชม"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dilek Saati: 24s Sonra Ben"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Годинник бажань: я за 24г"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng hồ ước: tôi sau 24h"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願望時鐘-遇見24小時後的自己"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "愿望时钟-遇见24小时后的自己"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願望時鐘-遇見24小時後的自己"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لالتقاط صور أو مقاطع فيديو للرغبات، ويتم حفظ المحتوى محليًا فقط."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'utilitza per fer fotos o vídeos de desitjos, i el contingut només es desa localment."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používá se k pořizování fotografií nebo videí přání a obsah se ukládá pouze lokálně."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruges til at tage billeder eller videoer af ønsker, og indholdet gemmes kun lokalt."
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird zum Aufnehmen von Fotos oder Videos von Wünschen verwendet und der Inhalt wird nur lokal gespeichert."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιείται για τη λήψη φωτογραφιών ή βίντεο με ευχές και το περιεχόμενο αποθηκεύεται μόνο τοπικά."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to take photos or videos of wishes, and the content is only saved locally."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to take photos or videos of wishes, and the content is only saved locally."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to take photos or videos of wishes, and the content is only saved locally."
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para tomar fotografías o videos de deseos y el contenido solo se guarda localmente."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para tomar fotografías o videos de deseos y el contenido solo se guarda localmente."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytetään kuvien tai videoiden ottamiseen toiveista, ja sisältö tallennetaan vain paikallisesti."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour prendre des photos ou des vidéos de souhaits, et le contenu n'est enregistré que localement."
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour prendre des photos ou des vidéos de souhaits, et le contenu n'est enregistré que localement."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "משמש לצילום תמונות או סרטונים של משאלות, והתוכן נשמר באופן מקומי בלבד."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इच्छाओं की तस्वीरें या वीडियो लेने के लिए उपयोग किया जाता है, और सामग्री केवल स्थानीय रूप से सहेजी जाती है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koristi se za snimanje fotografija ili videa želja, a sadržaj se sprema samo lokalno."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kívánságokról készült fényképek vagy videók készítésére szolgál, és a tartalom csak helyben kerül mentésre."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk mengambil foto atau video keinginan, dan kontennya hanya disimpan secara lokal."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzato per scattare foto o video degli auguri e il contenuto viene salvato solo localmente."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "願い事の写真やビデオを撮影するために使用され、コンテンツはローカルにのみ保存されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "소원을 담은 사진이나 영상을 촬영하는데 사용되며, 해당 내용은 로컬에만 저장됩니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk mengambil foto atau video hasrat, dan kandungannya hanya disimpan secara setempat."
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wordt gebruikt om foto's of video's van wensen te maken en de inhoud wordt alleen lokaal opgeslagen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Służy do robienia zdjęć lub filmów z życzeniami, a treść jest zapisywana tylko lokalnie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para tirar fotos ou vídeos de desejos, e o conteúdo só é salvo localmente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para tirar fotos ou vídeos de desejos, e o conteúdo só é salvo localmente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosit pentru a face fotografii sau videoclipuri cu dorințe, iar conținutul este salvat doar local."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используется для съемки фотографий или видео желаний, а контент сохраняется только локально."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa sa na snímanie fotografií alebo videí prianí a obsah sa ukladá iba lokálne."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Används för att ta foton eller filma önskemål, och innehållet sparas endast lokalt."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ใช้เพื่อถ่ายภาพหรือวิดีโอขอพร และเนื้อหาจะถูกบันทึกไว้ในเครื่องเท่านั้น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dileklerin fotoğraflarını veya videolarını çekmek için kullanılır ve içerik yalnızca yerel olarak kaydedilir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовується для зйомки фотографій або відео побажань, а вміст зберігається лише локально."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Được sử dụng để chụp ảnh hoặc quay video những lời chúc và nội dung chỉ được lưu cục bộ."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于拍摄许愿照片或视频，内容只保存在本机。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於拍攝許願照片或視頻，內容只保存在本機。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於拍攝許願照片或視頻，內容只保存在本機。"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brukes til å ta bilder eller videoer av ønsker, og innholdet lagres kun lokalt."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لتسجيل أصوات الفيديو المرغوبة، ويتم حفظ المحتوى محليًا فقط."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'utilitza per gravar sons de vídeo desitjats i el contingut només es desa localment."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používá se k nahrávání požadovaných zvuků videa a obsah se ukládá pouze lokálně."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruges til at optage ønskede videolyde, og indholdet gemmes kun lokalt."
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird zum Aufzeichnen gewünschter Videotöne verwendet und der Inhalt wird nur lokal gespeichert."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιείται για την εγγραφή ήχων βίντεο που επιθυμούν και το περιεχόμενο αποθηκεύεται μόνο τοπικά."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to record wishing video sounds, and the content is only saved locally."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to record wishing video sounds, and the content is only saved locally."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to record wishing video sounds, and the content is only saved locally."
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para grabar sonidos de vídeo deseados y el contenido sólo se guarda localmente."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para grabar sonidos de vídeo deseados y el contenido sólo se guarda localmente."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytetään haluttujen videoäänien tallentamiseen, ja sisältö tallennetaan vain paikallisesti."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour enregistrer les sons vidéo souhaités, et le contenu n'est enregistré que localement."
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour enregistrer les sons vidéo souhaités, et le contenu n'est enregistré que localement."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "משמש להקלטת צלילי וידאו של משאלות, והתוכן נשמר באופן מקומי בלבד."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इच्छापूर्ण वीडियो ध्वनियाँ रिकॉर्ड करने के लिए उपयोग किया जाता है, और सामग्री केवल स्थानीय रूप से सहेजी जाती है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koristi se za snimanje željenih video zvukova, a sadržaj se sprema samo lokalno."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kívánt videohangok rögzítésére szolgál, és a tartalom csak helyben kerül mentésre."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk merekam suara video yang diinginkan, dan kontennya hanya disimpan secara lokal."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzato per registrare i suoni dei video desiderati e il contenuto viene salvato solo localmente."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "希望のビデオサウンドを録音するために使用され、コンテンツはローカルにのみ保存されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원하는 영상 사운드를 녹음하는데 사용되며, 해당 내용은 로컬에만 저장됩니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk merakam bunyi video yang ingin, dan kandungannya hanya disimpan secara setempat."
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wordt gebruikt om gewenste videogeluiden op te nemen en de inhoud wordt alleen lokaal opgeslagen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Służy do nagrywania życzeń dźwięków wideo, a zawartość jest zapisywana tylko lokalnie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para gravar sons de vídeo desejados e o conteúdo é salvo apenas localmente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para gravar sons de vídeo desejados e o conteúdo é salvo apenas localmente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosit pentru a înregistra sunetele video dorite, iar conținutul este salvat doar local."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используется для записи желаемых звуков видео, а контент сохраняется только локально."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa sa na nahrávanie požadovaných zvukov videa a obsah sa ukladá iba lokálne."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Används för att spela in önskade videoljud, och innehållet sparas endast lokalt."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ใช้เพื่อบันทึกเสียงวิดีโอที่ต้องการ และเนื้อหาจะถูกบันทึกไว้ในเครื่องเท่านั้น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dilek video seslerini kaydetmek için kullanılır ve içerik yalnızca yerel olarak kaydedilir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовується для запису бажаних звуків відео, а вміст зберігається лише локально."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Được sử dụng để ghi lại âm thanh video chúc và nội dung chỉ được lưu cục bộ."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于录制许愿视频声音，内容只保存在本机。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於錄製許願視訊聲音，內容只保存在本機。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於錄製許願視訊聲音，內容只保存在本機。"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brukes til å ta opp ønsket videolyder, og innholdet lagres kun lokalt."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "Privacy - Photo Library Additions Usage Description",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لحفظ الصور المطلوبة أو مشاركة البطاقات في ألبومات الصور."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'utilitza per desar les imatges desitjades o compartir targetes als àlbums de fotos."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slouží k uložení požadovaných snímků nebo sdílení karet do fotoalb."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruges til at gemme ønskede billeder eller dele kort til fotoalbum."
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird zum Speichern gewünschter Bilder oder zum Teilen von Karten in Fotoalben verwendet."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιείται για την αποθήκευση των επιθυμητών εικόνων ή την κοινή χρήση καρτών σε άλμπουμ φωτογραφιών."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to save desired images or share cards to photo albums."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to save desired images or share cards to photo albums."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to save desired images or share cards to photo albums."
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para guardar las imágenes deseadas o compartir tarjetas en álbumes de fotos."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para guardar las imágenes deseadas o compartir tarjetas en álbumes de fotos."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytetään haluttujen kuvien tallentamiseen tai korttien jakamiseen valokuva-albumeihin."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour enregistrer les images souhaitées ou partager des cartes dans des albums photo."
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour enregistrer les images souhaitées ou partager des cartes dans des albums photo."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "משמש לשמירת תמונות רצויות או שיתוף כרטיסים באלבומי תמונות."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "वांछित छवियों को सहेजने या फोटो एलबम में कार्ड साझा करने के लिए उपयोग किया जाता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koristi se za spremanje željenih slika ili dijeljenje kartica u foto albume."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kívánt képek mentésére vagy a kártyák fotóalbumokba való megosztására szolgál."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk menyimpan gambar yang diinginkan atau membagikan kartu ke album foto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzato per salvare le immagini desiderate o condividere le carte negli album fotografici."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "希望の画像を保存したり、カードをフォト アルバムに共有したりするために使用します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원하는 이미지를 저장하거나 카드를 사진 앨범에 공유할 때 사용됩니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk menyimpan imej yang dikehendaki atau berkongsi kad ke album foto."
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wordt gebruikt om gewenste afbeeldingen op te slaan of kaarten te delen in fotoalbums."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Służy do zapisywania wybranych zdjęć lub udostępniania kart w albumach fotograficznych."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para salvar as imagens desejadas ou compartilhar cartões em álbuns de fotos."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para salvar as imagens desejadas ou compartilhar cartões em álbuns de fotos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosit pentru a salva imaginile dorite sau a partaja carduri în albume foto."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используется для сохранения нужных изображений или обмена карточками в фотоальбомах."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa sa na uloženie požadovaných obrázkov alebo zdieľanie kariet do fotoalbumov."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Används för att spara önskade bilder eller dela kort till fotoalbum."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ใช้เพื่อบันทึกภาพที่ต้องการหรือแชร์การ์ดไปยังอัลบั้มภาพ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İstenilen görüntüleri kaydetmek veya kartları fotoğraf albümlerine paylaşmak için kullanılır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовується для збереження бажаних зображень або обміну картками у фотоальбомах."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Được sử dụng để lưu hình ảnh mong muốn hoặc chia sẻ thẻ vào album ảnh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于保存愿望影像或分享卡到相册。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於保存願望影像或分享卡片到相簿。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於保存願望影像或分享卡片到相簿。"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brukes til å lagre ønskede bilder eller dele kort i fotoalbum."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "comment": "Privacy - Photo Library Usage Description",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لتحديد صورة أو مقطع فيديو مرغوب فيه كشاهد للعد التنازلي."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'utilitza per seleccionar una foto o un vídeo de desig com a testimoni del compte enrere."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používá se k výběru fotografie nebo videa přání jako svědka odpočítávání."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruges til at vælge et ønskebillede eller video som et nedtællingsvidne."
+          }
+        },
+        "de-DE": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird verwendet, um ein gewünschtes Foto oder Video als Countdown-Zeuge auszuwählen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιείται για την επιλογή μιας φωτογραφίας ή ενός βίντεο ευχής ως μάρτυρας αντίστροφης μέτρησης."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to select a wish photo or video as a countdown witness."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to select a wish photo or video as a countdown witness."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to select a wish photo or video as a countdown witness."
+          }
+        },
+        "es-ES": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para seleccionar una foto o un vídeo de un deseo como testigo de la cuenta atrás."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se utiliza para seleccionar una foto o un vídeo de un deseo como testigo de la cuenta atrás."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytetään toivekuvan tai -videon valitsemiseen lähtölaskennan todistajaksi."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour sélectionner une photo ou une vidéo de souhait comme témoin du compte à rebours."
+          }
+        },
+        "fr-FR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé pour sélectionner une photo ou une vidéo de souhait comme témoin du compte à rebours."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "משמש לבחירת תמונת משאלה או סרטון כעד ספירה לאחור."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उलटी गिनती गवाह के रूप में एक इच्छा फोटो या वीडियो का चयन करने के लिए उपयोग किया जाता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koristi se za odabir željene fotografije ili videa kao svjedoka odbrojavanja."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egy kívánságfotó vagy videó kiválasztására szolgál visszaszámláló tanúként."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk memilih foto atau video keinginan sebagai saksi hitung mundur."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzato per selezionare una foto o un video desiderato come testimone del conto alla rovescia."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カウントダウンの証人として願いの写真またはビデオを選択するために使用されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카운트다운 증인으로 원하는 사진이나 비디오를 선택하는 데 사용됩니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digunakan untuk memilih foto atau video hasrat sebagai saksi undur."
+          }
+        },
+        "nl-NL": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wordt gebruikt om een ​​wensfoto of -video te selecteren als aftelgetuige."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Służy do wybierania zdjęcia lub filmu życzeń jako świadka odliczania."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para selecionar uma foto ou vídeo desejado como testemunha da contagem regressiva."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado para selecionar uma foto ou vídeo desejado como testemunha da contagem regressiva."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosit pentru a selecta o fotografie sau un videoclip dorit ca martor cu numărătoare inversă."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используется для выбора желаемой фотографии или видео в качестве свидетеля обратного отсчета."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa sa na výber fotografie alebo videa priania ako svedka odpočítavania."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Används för att välja ett önskefoto eller video som ett nedräkningsvittne."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ใช้เลือกรูปภาพหรือวิดีโอขอพรเป็นสักขีพยานนับถอยหลัง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri sayım tanığı olarak bir dilek fotoğrafını veya videosunu seçmek için kullanılır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовується для вибору фотографії чи відео бажання як свідка зворотного відліку."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Được sử dụng để chọn ảnh hoặc video mong muốn làm nhân chứng đếm ngược."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于选择愿望照片或视频作为倒计时见证。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於選擇願望照片或影片作為倒數見證。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用於選擇願望照片或影片作為倒數見證。"
+          }
+        },
+        "no": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brukes til å velge et ønskebilde eller video som et nedtellingsvitne."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

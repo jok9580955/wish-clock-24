@@ -1,0 +1,84 @@
+default_platform(:ios)
+
+APP_IDENTIFIER = "daniaogewoddaniao--ji333.-------24------"
+DEFAULT_KEY_ID = "JD5G4LG5XN"
+DEFAULT_ISSUER_ID = "f68594d0-23a9-480d-8f1d-6c84b40bf664"
+DEFAULT_KEY_PATH = File.expand_path("~/Desktop/AuthKey_#{DEFAULT_KEY_ID}.p8")
+
+def asc_api_key
+  key_id = ENV.fetch("APP_STORE_CONNECT_API_KEY_ID", DEFAULT_KEY_ID)
+  issuer_id = ENV.fetch("APP_STORE_CONNECT_API_KEY_ISSUER_ID", DEFAULT_ISSUER_ID)
+  key_filepath = ENV.fetch("APP_STORE_CONNECT_API_KEY_KEYFILEPATH", DEFAULT_KEY_PATH)
+
+  UI.user_error!("Missing App Store Connect API key file: #{key_filepath}") unless File.exist?(key_filepath)
+
+  app_store_connect_api_key(
+    key_id: key_id,
+    issuer_id: issuer_id,
+    key_filepath: key_filepath,
+    duration: 1200,
+    in_house: false
+  )
+end
+
+def app_review_information_from_env
+  required_keys = %w[
+    APP_REVIEW_FIRST_NAME
+    APP_REVIEW_LAST_NAME
+    APP_REVIEW_PHONE
+    APP_REVIEW_EMAIL
+  ]
+  return nil unless required_keys.all? { |key| ENV[key].to_s.strip.length.positive? }
+
+  {
+    first_name: ENV.fetch("APP_REVIEW_FIRST_NAME"),
+    last_name: ENV.fetch("APP_REVIEW_LAST_NAME"),
+    phone_number: ENV.fetch("APP_REVIEW_PHONE"),
+    email_address: ENV.fetch("APP_REVIEW_EMAIL"),
+    notes: ENV.fetch("APP_REVIEW_NOTES", "This app does not require login. No demo account is required.")
+  }
+end
+
+platform :ios do
+  desc "Validate local release assets before uploads"
+  lane :validate_local do
+    sh("python3 scripts/validate_release_assets.py")
+  end
+
+  desc "Upload localized App Store metadata only"
+  lane :upmeta do
+    validate_local
+    options = {
+      api_key: asc_api_key,
+      app_identifier: APP_IDENTIFIER,
+      metadata_path: "fastlane/metadata",
+      skip_screenshots: true,
+      skip_binary_upload: true,
+      submit_for_review: false,
+      run_precheck_before_submit: false,
+      precheck_include_in_app_purchases: false,
+      force: true
+    }
+    review_information = app_review_information_from_env
+    options[:app_review_information] = review_information if review_information
+    deliver(options)
+  end
+
+  desc "Upload localized App Store screenshots only"
+  lane :uppic do
+    sh("python3 scripts/validate_release_assets.py --require-screenshots")
+    deliver(
+      api_key: asc_api_key,
+      app_identifier: APP_IDENTIFIER,
+      screenshots_path: "fastlane/screenshots",
+      skip_metadata: true,
+      skip_binary_upload: true,
+      overwrite_screenshots: true,
+      submit_for_review: false,
+      run_precheck_before_submit: false,
+      precheck_include_in_app_purchases: false,
+      force: true
+    )
+  end
+end
+

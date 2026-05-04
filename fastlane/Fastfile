@@ -1,9 +1,16 @@
+require "shellwords"
+
 default_platform(:ios)
 
 APP_IDENTIFIER = "daniaogewoddaniao--ji333.-------24------"
 DEFAULT_KEY_ID = "JD5G4LG5XN"
 DEFAULT_ISSUER_ID = "f68594d0-23a9-480d-8f1d-6c84b40bf664"
 DEFAULT_KEY_PATH = File.expand_path("~/Desktop/AuthKey_#{DEFAULT_KEY_ID}.p8")
+REPO_ROOT = File.expand_path("..", __dir__)
+
+def repo_sh(command)
+  sh("cd #{REPO_ROOT.shellescape} && #{command}")
+end
 
 def asc_api_key
   key_id = ENV.fetch("APP_STORE_CONNECT_API_KEY_ID", DEFAULT_KEY_ID)
@@ -42,7 +49,7 @@ end
 platform :ios do
   desc "Validate local release assets before uploads"
   lane :validate_local do
-    sh("python3 scripts/validate_release_assets.py")
+    repo_sh("python3 scripts/validate_release_assets.py")
   end
 
   desc "Upload localized App Store metadata only"
@@ -66,7 +73,7 @@ platform :ios do
 
   desc "Upload localized App Store screenshots only"
   lane :uppic do
-    sh("python3 scripts/validate_release_assets.py --require-screenshots")
+    repo_sh("python3 scripts/validate_release_assets.py --require-screenshots")
     deliver(
       api_key: asc_api_key,
       app_identifier: APP_IDENTIFIER,
@@ -81,4 +88,3 @@ platform :ios do
     )
   end
 end
-

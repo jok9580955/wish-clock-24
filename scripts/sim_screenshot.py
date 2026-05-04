@@ -60,6 +60,18 @@ def boot_device(name: str) -> str:
 
 
 def built_app_path() -> Path:
+    run(
+        [
+            "xcodebuild",
+            "-project",
+            PROJECT,
+            "-scheme",
+            SCHEME,
+            "-destination",
+            "generic/platform=iOS Simulator",
+            "build",
+        ]
+    )
     build = run(
         [
             "xcodebuild",
@@ -83,19 +95,6 @@ def built_app_path() -> Path:
     if not build_dir:
         raise SystemExit("Could not resolve BUILT_PRODUCTS_DIR")
     app_path = Path(build_dir) / f"{SCHEME}.app"
-    if not app_path.exists():
-        run(
-            [
-                "xcodebuild",
-                "-project",
-                PROJECT,
-                "-scheme",
-                SCHEME,
-                "-destination",
-                "generic/platform=iOS Simulator",
-                "build",
-            ]
-        )
     if not app_path.exists():
         raise SystemExit(f"Built app not found: {app_path}")
     return app_path

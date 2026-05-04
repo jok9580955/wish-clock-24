@@ -211,8 +211,8 @@ final class WishStore: ObservableObject {
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
             guard granted else { return }
             let content = UNMutableNotificationContent()
-            content.title = "愿望倒计时完成"
-            content.body = "\(entry.title) 已经走过 24 小时，回来见证此刻。"
+            content.title = String(localized: "愿望倒计时完成")
+            content.body = String(localized: "\(entry.title) 已经走过 24 小时，回来见证此刻。")
             content.sound = .default
 
             let interval = max(entry.revealAt.timeIntervalSinceNow, 5)
@@ -245,7 +245,7 @@ struct WishEntry: Identifiable, Codable, Equatable {
     }
 
     var shareText: String {
-        "我的愿望「\(title)」完成了一段 24 小时倒计时。\(proofNote)"
+        String(localized: "我的愿望「\(title)」完成了一段 24 小时倒计时。\(proofNote)")
     }
 }
 
@@ -261,12 +261,12 @@ enum WishCategory: String, CaseIterable, Codable, Identifiable {
 
     var title: String {
         switch self {
-        case .life: "生活愿望"
-        case .wealth: "财运机遇"
-        case .love: "关系心愿"
-        case .courage: "勇气挑战"
-        case .study: "学习成长"
-        case .health: "身心健康"
+        case .life: String(localized: "生活愿望")
+        case .wealth: String(localized: "财运机遇")
+        case .love: String(localized: "关系心愿")
+        case .courage: String(localized: "勇气挑战")
+        case .study: String(localized: "学习成长")
+        case .health: String(localized: "身心健康")
         }
     }
 

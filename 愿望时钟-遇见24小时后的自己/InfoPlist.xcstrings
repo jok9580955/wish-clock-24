@@ -4,12 +4,6 @@
     "CFBundleDisplayName": {
       "comment": "Bundle display name",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ساعة الأمنيات: أنا بعد 24س"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -220,12 +214,6 @@
             "value": "Đồng hồ ước: tôi sau 24h"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望時鐘-遇見24小時後的自己"
-          }
-        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -236,6 +224,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "願望時鐘-遇見24小時後的自己"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
           }
         }
       }
@@ -244,12 +244,6 @@
       "comment": "Bundle name",
       "extractionState": "extracted_with_value",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ساعة الأمنيات: أنا بعد 24س"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -460,12 +454,6 @@
             "value": "Đồng hồ ước: tôi sau 24h"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望時鐘-遇見24小時後的自己"
-          }
-        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -477,18 +465,24 @@
             "state": "translated",
             "value": "願望時鐘-遇見24小時後的自己"
           }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
         }
       }
     },
     "NSCameraUsageDescription": {
       "comment": "Privacy - Camera Usage Description",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم لالتقاط صور أو مقاطع فيديو للرغبات، ويتم حفظ المحتوى محليًا فقط."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -705,16 +699,22 @@
             "value": "用於拍攝許願照片或視頻，內容只保存在本機。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用於拍攝許願照片或視頻，內容只保存在本機。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Brukes til å ta bilder eller videoer av ønsker, og innholdet lagres kun lokalt."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لالتقاط صور أو مقاطع فيديو للرغبات، ويتم حفظ المحتوى محليًا فقط."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to take photos or videos of wishes, and the content is only saved locally."
           }
         }
       }
@@ -722,12 +722,6 @@
     "NSMicrophoneUsageDescription": {
       "comment": "Privacy - Microphone Usage Description",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم لتسجيل أصوات الفيديو المرغوبة، ويتم حفظ المحتوى محليًا فقط."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -944,16 +938,22 @@
             "value": "用於錄製許願視訊聲音，內容只保存在本機。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用於錄製許願視訊聲音，內容只保存在本機。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Brukes til å ta opp ønsket videolyder, og innholdet lagres kun lokalt."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لتسجيل أصوات الفيديو المرغوبة، ويتم حفظ المحتوى محليًا فقط."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to record wishing video sounds, and the content is only saved locally."
           }
         }
       }
@@ -961,12 +961,6 @@
     "NSPhotoLibraryAddUsageDescription": {
       "comment": "Privacy - Photo Library Additions Usage Description",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم لحفظ الصور المطلوبة أو مشاركة البطاقات في ألبومات الصور."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1183,16 +1177,22 @@
             "value": "用於保存願望影像或分享卡片到相簿。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用於保存願望影像或分享卡片到相簿。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Brukes til å lagre ønskede bilder eller dele kort i fotoalbum."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لحفظ الصور المطلوبة أو مشاركة البطاقات في ألبومات الصور."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to save desired images or share cards to photo albums."
           }
         }
       }
@@ -1200,12 +1200,6 @@
     "NSPhotoLibraryUsageDescription": {
       "comment": "Privacy - Photo Library Usage Description",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم لتحديد صورة أو مقطع فيديو مرغوب فيه كشاهد للعد التنازلي."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1422,16 +1416,22 @@
             "value": "用於選擇願望照片或影片作為倒數見證。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用於選擇願望照片或影片作為倒數見證。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Brukes til å velge et ønskebilde eller video som et nedtellingsvitne."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم لتحديد صورة أو مقطع فيديو مرغوب فيه كشاهد للعد التنازلي."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to select a wish photo or video as a countdown witness."
           }
         }
       }

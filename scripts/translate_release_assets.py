@@ -16,13 +16,14 @@ DOCS = Path("docs")
 CACHE_PATH = Path(".translation_cache.json")
 
 LOCALES = [
-    "ar",
+    "ar-SA",
     "ca",
     "cs",
     "da",
     "de-DE",
     "el",
     "en-AU",
+    "en-CA",
     "en-GB",
     "en-US",
     "es-ES",
@@ -52,19 +53,19 @@ LOCALES = [
     "tr",
     "uk",
     "vi",
-    "zh-HK",
     "zh-Hans",
     "zh-Hant",
 ]
 
 APP_NAME_BY_LOCALE = {
-    "ar": "ساعة الأمنيات: أنا بعد 24س",
+    "ar-SA": "ساعة الأمنيات: أنا بعد 24س",
     "ca": "Rellotge desitjos: jo 24h",
     "cs": "Hodiny přání: já za 24 h",
     "da": "Ønskeur: mig om 24t",
     "de-DE": "Wunschuhr: Ich in 24h",
     "el": "Ρολόι ευχών: εγώ 24ω",
     "en-AU": "Wish Clock: 24h Self",
+    "en-CA": "Wish Clock: 24h Self",
     "en-GB": "Wish Clock: 24h Self",
     "en-US": "Wish Clock: 24h Self",
     "es-ES": "Reloj de deseos: yo 24h",
@@ -94,19 +95,19 @@ APP_NAME_BY_LOCALE = {
     "tr": "Dilek Saati: 24s Sonra Ben",
     "uk": "Годинник бажань: я за 24г",
     "vi": "Đồng hồ ước: tôi sau 24h",
-    "zh-HK": "願望時鐘-遇見24小時後的自己",
     "zh-Hans": "愿望时钟-遇见24小时后的自己",
     "zh-Hant": "願望時鐘-遇見24小時後的自己",
 }
 
 GOOGLE_TARGET = {
-    "ar": "ar",
+    "ar-SA": "ar",
     "ca": "ca",
     "cs": "cs",
     "da": "da",
     "de-DE": "de",
     "el": "el",
     "en-AU": "en",
+    "en-CA": "en",
     "en-GB": "en",
     "en-US": "en",
     "es-ES": "es",
@@ -136,22 +137,15 @@ GOOGLE_TARGET = {
     "tr": "tr",
     "uk": "uk",
     "vi": "vi",
-    "zh-HK": "zh-TW",
     "zh-Hans": "zh-CN",
     "zh-Hant": "zh-TW",
 }
 
-EN_LOCALES = {"en-AU", "en-GB", "en-US"}
+EN_LOCALES = {"en-AU", "en-CA", "en-GB", "en-US"}
 CJK_RE = re.compile(r"[\u3400-\u9fff]")
 MAX_WORKERS = 16
 
 ZH_HANT_OVERRIDES = {
-    "zh-HK": {
-        "愿望24小时": "願望24小時",
-        "简体中文": "簡體中文",
-        "繁體中文": "繁體中文",
-        "香港繁體中文": "香港繁體中文",
-    },
     "zh-Hant": {
         "愿望24小时": "願望24小時",
         "简体中文": "簡體中文",
@@ -164,7 +158,6 @@ FIXED_ZH_TO_EN = {
     "愿望24小时": "Wish 24h",
     "简体中文": "Simplified Chinese",
     "繁體中文": "Traditional Chinese",
-    "香港繁體中文": "Traditional Chinese (Hong Kong)",
     "日本語": "Japanese",
 }
 
@@ -173,11 +166,6 @@ FIXED_BY_LOCALE = {
         "Wish 24h": "愿望24小时",
         "One wish. 24h proof.": "一个愿望，24小时见证",
         "Start a 24-hour promise to your future self.": "给 24 小时后的自己一个承诺。",
-    },
-    "zh-HK": {
-        "Wish 24h": "願望24小時",
-        "One wish. 24h proof.": "一個願望，24小時見證",
-        "Start a 24-hour promise to your future self.": "給 24 小時後的自己一個承諾。",
     },
     "zh-Hant": {
         "Wish 24h": "願望24小時",
@@ -251,7 +239,7 @@ EN_SOURCE_OVERRIDES = {
 
 LOCALE_VALUE_OVERRIDES = {
     ("Share", "de-DE", "en"): "Teilen",
-    ("Wish 24h", "ar", "en"): "Wish 24h",
+    ("Wish 24h", "ar-SA", "en"): "Wish 24h",
     ("Wish 24h", "ca", "en"): "Wish 24h",
     ("Wish 24h", "cs", "en"): "Wish 24h",
     ("Wish 24h", "da", "en"): "Wish 24h",
@@ -460,7 +448,7 @@ def translate_catalog(path: Path) -> None:
         entries.append((entry, english_value))
         entry["localizations"] = {k: v for k, v in entry.get("localizations", {}).items() if k in LOCALES}
         for locale in LOCALES:
-            if locale in {"zh-Hans", "zh-HK", "zh-Hant"}:
+            if locale in {"zh-Hans", "zh-Hant"}:
                 task = (source_value, locale, "zh-CN")
             elif locale in EN_LOCALES:
                 task = (source_value, locale, "zh-CN")
@@ -472,7 +460,7 @@ def translate_catalog(path: Path) -> None:
     for entry, english_value in entries:
         source_value = entry["localizations"].get("zh-Hans", {}).get("stringUnit", {}).get("value")
         for locale in LOCALES:
-            if locale in {"zh-Hans", "zh-HK", "zh-Hant"}:
+            if locale in {"zh-Hans", "zh-Hant"}:
                 key = (source_value, locale, "zh-CN")
             elif locale in EN_LOCALES:
                 key = (source_value, locale, "zh-CN")
@@ -558,7 +546,7 @@ def translate_docs() -> None:
                     "date": "生效日期：2026-05-04",
                 }
             )
-        elif locale in {"zh-HK", "zh-Hant"}:
+        elif locale == "zh-Hant":
             translated.update(
                 {
                     "privacy_title": "願望時鐘-遇見24小時後的自己 隱私政策",

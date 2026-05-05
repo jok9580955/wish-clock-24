@@ -4,12 +4,6 @@
     "\\(entry.title) 已经走过 24 小时，回来见证此刻。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "\\(entry.title) أكمل 24 ساعة. أعود لتشهد هذه اللحظة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -226,16 +220,22 @@
             "value": "\\(entry.title) 走過 24 小時，回來見證此刻。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "\\(entry.title) 走過 24 小時，回來見證此刻。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "\\(entry.title) har fullført 24 timer. Kom tilbake for å se dette øyeblikket."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(entry.title) أكمل 24 ساعة. أعود لتشهد هذه اللحظة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(entry.title) has completed 24 hours. Come back to witness this moment."
           }
         }
       }
@@ -243,12 +243,6 @@
     "\\(store.completedWishes.count) 条记录": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "\\(store.completedWishes.count) السجلات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -465,28 +459,28 @@
             "value": "\\(store.completedWishes.count) 筆記錄"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "\\(store.completedWishes.count) 筆記錄"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "\\(store.completedWishes.count) poster"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(store.completedWishes.count) السجلات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(store.completedWishes.count) records"
           }
         }
       }
     },
     "24 小时后提醒": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تذكير لمدة 24 ساعة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -703,28 +697,28 @@
             "value": "24 小時後提醒"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "24 小時後提醒"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "24-timers påminnelse"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تذكير لمدة 24 ساعة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24-hour reminder"
           }
         }
       }
     },
     "24 小时后提醒我": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ذكرني بعد 24 ساعة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -941,28 +935,28 @@
             "value": "24 小時後提醒我"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "24 小時後提醒我"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Påminn meg etter 24 timer"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذكرني بعد 24 ساعة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remind me after 24 hours"
           }
         }
       }
     },
     "24 小时已完成": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "24 ساعة كاملة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1179,16 +1173,22 @@
             "value": "24 小時已完成"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "24 小時已完成"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "24 timer fullført"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 ساعة كاملة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 Hours Complete"
           }
         }
       }
@@ -1196,12 +1196,6 @@
     "24 小时提醒": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تذكير لمدة 24 ساعة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1418,28 +1412,28 @@
             "value": "24 小時提醒"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "24 小時提醒"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "24-timers påminnelse"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تذكير لمدة 24 ساعة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24-hour reminder"
           }
         }
       }
     },
     "不是占卜结论，而是帮你选择更适合自己的愿望行动节奏。": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ليس الكهانة، مجرد وسيلة لاختيار إيقاع عمل أفضل لرغبتك."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1656,16 +1650,22 @@
             "value": "不是占卜結論，而是幫你選擇更適合自己的願望行動節奏。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不是占卜結論，而是幫你選擇更適合自己的願望行動節奏。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ikke spådom, bare en måte å velge en bedre handlingsrytme etter ditt ønske."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليس الكهانة، مجرد وسيلة لاختيار إيقاع عمل أفضل لرغبتك."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not fortune telling, just a way to choose a better action rhythm for your wish."
           }
         }
       }
@@ -1673,12 +1673,6 @@
     "主动创造": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أخذ زمام المبادرة لإنشاء"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -1895,28 +1889,28 @@
             "value": "主動創造"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主動創造"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ta initiativ til å skape"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أخذ زمام المبادرة لإنشاء"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take the initiative to create"
           }
         }
       }
     },
     "价格请在 App Store Connect 的价格与销售范围中设置": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "قم بتعيين السعر والتوفر في App Store Connect"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -2133,16 +2127,22 @@
             "value": "價格請在 App Store Connect 的價格與銷售範圍中設定"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "價格請在 App Store Connect 的價格與銷售範圍中設定"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Angi pris og tilgjengelighet i App Store Connect"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بتعيين السعر والتوفر في App Store Connect"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set price and availability in App Store Connect"
           }
         }
       }
@@ -2150,12 +2150,6 @@
     "你习惯让愿望慢慢成形。适合把目标拆成温柔的小动作，并给自己留出安静确认的时间。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لديك عادة ترك رغباتك تتشكل ببطء. من المناسب تقسيم الهدف إلى إجراءات صغيرة لطيفة ومنح نفسك الوقت للتأكيد الهادئ."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -2372,16 +2366,22 @@
             "value": "你習慣讓願望慢慢成形。適合把目標拆成溫柔的小動作，並為自己留出安靜確認的時間。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你習慣讓願望慢慢成形。適合把目標拆成溫柔的小動作，並為自己留出安靜確認的時間。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Du har for vane å la dine ønsker ta form sakte. Det er egnet til å bryte ned målet i milde små handlinger og gi deg selv tid til rolig bekreftelse."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لديك عادة ترك رغباتك تتشكل ببطء. من المناسب تقسيم الهدف إلى إجراءات صغيرة لطيفة ومنح نفسك الوقت للتأكيد الهادئ."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have a habit of letting your wishes take shape slowly. It’s suitable to break down the goal into gentle small actions and give yourself time for quiet confirmation."
           }
         }
       }
@@ -2389,12 +2389,6 @@
     "你最需要 24 小时后的自己提醒什么？": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ما هو أكثر شيء تحتاج إلى تذكيره بنفسك بعد 24 ساعة من الآن؟"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -2611,16 +2605,22 @@
             "value": "你最需要 24 小時後的自己提醒什麼？"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你最需要 24 小時後的自己提醒什麼？"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Hva trenger du mest for å bli minnet på deg selv 24 timer fra nå?"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما هو أكثر شيء تحتاج إلى تذكيره بنفسك بعد 24 ساعة من الآن؟"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What do you most need to be reminded of yourself 24 hours from now?"
           }
         }
       }
@@ -2628,12 +2628,6 @@
     "你对变化和机会很敏感。适合在 24 小时内主动联系、尝试、观察外界给你的反馈。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أنت حساس للتغيير والفرصة. إنها مناسبة للاتصال بشكل استباقي ومحاولة ملاحظة التعليقات الواردة من العالم الخارجي في غضون 24 ساعة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -2850,16 +2844,22 @@
             "value": "你對變化和機會很敏感。適合在 24 小時內主動聯繫、嘗試、觀察外界給你的回饋。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你對變化和機會很敏感。適合在 24 小時內主動聯繫、嘗試、觀察外界給你的回饋。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Du er følsom for endringer og muligheter. Det er egnet for proaktivt å kontakte, prøve og observere tilbakemeldinger fra omverdenen innen 24 timer."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت حساس للتغيير والفرصة. إنها مناسبة للاتصال بشكل استباقي ومحاولة ملاحظة التعليقات الواردة من العالم الخارجي في غضون 24 ساعة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You are sensitive to change and opportunity. It’s suitable to proactively contact, try, and observe feedback from the outside world within 24 hours."
           }
         }
       }
@@ -2867,12 +2867,6 @@
     "你靠行动把愿望推向现实。适合设置一个明确挑战，让明天的自己看到今天的勇气。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أنت تعتمد على الإجراءات لدفع رغباتك إلى واقع ملموس. ومن المناسب أن نضع تحدياً واضحاً حتى تتمكن نفس الغد من رؤية شجاعة اليوم."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -3089,28 +3083,28 @@
             "value": "你靠行動把願望推向現實。適合設定一個明確挑戰，讓明天的自己能看見今天的勇氣。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你靠行動把願望推向現實。適合設定一個明確挑戰，讓明天的自己能看見今天的勇氣。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Du er avhengig av handlinger for å få dine ønsker til virkelighet. Det passer å sette en klar utfordring slik at morgendagens selv kan se dagens mot."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت تعتمد على الإجراءات لدفع رغباتك إلى واقع ملموس. ومن المناسب أن نضع تحدياً واضحاً حتى تتمكن نفس الغد من رؤية شجاعة اليوم."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You rely on actions to push your wishes into reality. It’s suitable to set a clear challenge so that tomorrow’s self can see the courage of today."
           }
         }
       }
     },
     "倒计时从创建的这一刻开始。把愿望说清楚，未来的你才知道该如何回应。": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العد التنازلي يبدأ الآن. اجعل الرغبة واضحة حتى تعرف نفسك المستقبلية كيفية الرد."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -3327,28 +3321,28 @@
             "value": "倒數計時從創建的這一刻開始。把願望說清楚，未來的你才知道該如何回應。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "倒數計時從創建的這一刻開始。把願望說清楚，未來的你才知道該如何回應。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Nedtellingen starter nå. Gjør ønsket klart slik at ditt fremtidige jeg vet hvordan du skal svare."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العد التنازلي يبدأ الآن. اجعل الرغبة واضحة حتى تعرف نفسك المستقبلية كيفية الرد."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The countdown starts now. Make the wish clear so your future self knows how to respond."
           }
         }
       }
     },
     "停止本轮": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وقف الجولة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -3565,16 +3559,22 @@
             "value": "停止本輪"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止本輪"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Stopp runde"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وقف الجولة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Round"
           }
         }
       }
@@ -3582,12 +3582,6 @@
     "先感受": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اشعر أولاً"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -3804,28 +3798,28 @@
             "value": "先感受"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "先感受"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Føl først"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اشعر أولاً"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feel first"
           }
         }
       }
     },
     "免费版本，无内购模块": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نسخة مجانية، لا يوجد عمليات شراء داخل التطبيق"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -4042,16 +4036,22 @@
             "value": "免費版本，無內購模組"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "免費版本，無內購模組"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Gratisversjon, ingen kjøp i appen"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة مجانية، لا يوجد عمليات شراء داخل التطبيق"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free version, no in-app purchases"
           }
         }
       }
@@ -4059,12 +4059,6 @@
     "关系心愿": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رغبات العلاقة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -4281,28 +4275,28 @@
             "value": "關係心願"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "關係心願"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "forhold ønsker"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رغبات العلاقة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "relationship wishes"
           }
         }
       }
     },
     "再来一轮": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ من جديد"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -4519,28 +4513,28 @@
             "value": "再來一輪"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再來一輪"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Start på nytt"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ من جديد"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Again"
           }
         }
       }
     },
     "写下一个清晰的小愿望，留下自拍或视频证据，让 24 小时后的自己来回应。": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اكتب أمنية واحدة واضحة، وأضف صورة ذاتية أو دليل فيديو، ودع نفسك المستقبلية تستجيب بعد 24 ساعة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -4757,28 +4751,28 @@
             "value": "寫下一個清晰的小願望，留下自拍或影片證據，讓 24 小時後的自己來回應。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "寫下一個清晰的小願望，留下自拍或影片證據，讓 24 小時後的自己來回應。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skriv ett klart ønske, legg til selfie- eller videobevis, og la ditt fremtidige selv svare etter 24 timer."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب أمنية واحدة واضحة، وأضف صورة ذاتية أو دليل فيديو، ودع نفسك المستقبلية تستجيب بعد 24 ساعة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write one clear wish, add selfie or video proof, and let your future self respond after 24 hours."
           }
         }
       }
     },
     "写下这次愿望的结果": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اكتب نتيجة هذه الرغبة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -4995,28 +4989,28 @@
             "value": "寫下這次願望的結果"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "寫下這次願望的結果"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skriv resultatet av dette ønsket"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب نتيجة هذه الرغبة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write the outcome of this wish"
           }
         }
       }
     },
     "分享": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يشارك"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -5233,28 +5227,28 @@
             "value": "分享"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分享"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Dele"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يشارك"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
           }
         }
       }
     },
     "分享当前愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مشاركة الرغبات الحالية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -5471,16 +5465,22 @@
             "value": "分享當前願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "分享當前願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Del nåværende ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة الرغبات الحالية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Current Wish"
           }
         }
       }
@@ -5488,12 +5488,6 @@
     "列表": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "قائمة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -5710,16 +5704,22 @@
             "value": "清單"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清單"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "liste"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قائمة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "list"
           }
         }
       }
@@ -5727,12 +5727,6 @@
     "列计划": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ضع خططًا"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -5949,28 +5943,28 @@
             "value": "列計劃"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "列計劃"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Lag planer"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضع خططًا"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make plans"
           }
         }
       }
     },
     "创建愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إنشاء الرغبات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -6187,28 +6181,28 @@
             "value": "創建願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "創建願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Lag ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء الرغبات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create Wish"
           }
         }
       }
     },
     "删除": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يمسح"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -6425,16 +6419,22 @@
             "value": "刪除"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刪除"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Slett"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمسح"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
           }
         }
       }
@@ -6442,12 +6442,6 @@
     "别着急": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لا تقلق"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -6664,16 +6658,22 @@
             "value": "別急"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "別急"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "ikke bekymre deg"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا تقلق"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "don't worry"
           }
         }
       }
@@ -6681,12 +6681,6 @@
     "到点通知": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الإخطار عند الوصول"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -6903,16 +6897,22 @@
             "value": "到點通知"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "到點通知"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Melding ved ankomst"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإخطار عند الوصول"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification on arrival"
           }
         }
       }
@@ -6920,12 +6920,6 @@
     "勇气": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "شجاعة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -7142,16 +7136,22 @@
             "value": "勇氣"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "勇氣"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "mot"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شجاعة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "courage"
           }
         }
       }
@@ -7159,12 +7159,6 @@
     "勇气创造型": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مبدع شجاع"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -7381,16 +7375,22 @@
             "value": "勇氣創造型"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "勇氣創造型"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "modig kreativ"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مبدع شجاع"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "courageous creative"
           }
         }
       }
@@ -7398,12 +7398,6 @@
     "勇气挑战": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الشجاعة للتحدي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -7620,28 +7614,28 @@
             "value": "勇氣挑戰"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "勇氣挑戰"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Mot til å utfordre"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشجاعة للتحدي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Courage to challenge"
           }
         }
       }
     },
     "发布设置": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إعدادات النشر"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -7858,28 +7852,28 @@
             "value": "發佈設定"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "發佈設定"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Publiseringsinnstillinger"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعدادات النشر"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publishing settings"
           }
         }
       }
     },
     "取消": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يلغي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -8096,28 +8090,28 @@
             "value": "取消"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "取消"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Kansellere"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلغي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         }
       }
     },
     "只保存到本机。记录今天的愿望，24 小时后把答案交还给未来的自己。": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مخزنة فقط على هذا الجهاز. سجل أمنية اليوم ودع مستقبلك يجيب عليك خلال 24 ساعة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -8334,16 +8328,22 @@
             "value": "只保存到本機。記錄今天的願望，24 小時後把答案交還給未來的自己。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只保存到本機。記錄今天的願望，24 小時後把答案交還給未來的自己。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Lagret kun på denne enheten. Ta opp dagens ønske og la ditt fremtidige selv svare på 24 timer."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخزنة فقط على هذا الجهاز. سجل أمنية اليوم ودع مستقبلك يجيب عليك خلال 24 ساعة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stored only on this device. Record today’s wish and let your future self answer in 24 hours."
           }
         }
       }
@@ -8351,12 +8351,6 @@
     "可见证": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مستعد"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -8573,16 +8567,22 @@
             "value": "可見證"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可見證"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ferdig"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستعد"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
           }
         }
       }
@@ -8590,12 +8590,6 @@
     "学习成长": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعلم وتنمو"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -8812,16 +8806,22 @@
             "value": "學習成長"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "學習成長"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Lær og veks"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعلم وتنمو"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Learn and grow"
           }
         }
       }
@@ -8829,12 +8829,6 @@
     "安静生长": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تنمو بهدوء"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -9051,28 +9045,28 @@
             "value": "安靜生長"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安靜生長"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "vokse stille"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنمو بهدوء"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "grow quietly"
           }
         }
       }
     },
     "完成一轮 24 小时见证后，它会留在这里。": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ستظهر هنا الرغبات المكتملة على مدار 24 ساعة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -9289,28 +9283,28 @@
             "value": "完成一輪 24 小時見證後，它會留在這裡。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成一輪 24 小時見證後，它會留在這裡。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Utfylte 24-timers ønsker vil dukke opp her."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستظهر هنا الرغبات المكتملة على مدار 24 ساعة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed 24-hour wishes will appear here."
           }
         }
       }
     },
     "已保存愿望视频": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمنى حفظ الفيديو"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -9527,28 +9521,28 @@
             "value": "已保存願望視頻"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已保存願望視頻"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønsker video lagret"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتمنى حفظ الفيديو"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish video saved"
           }
         }
       }
     },
     "已准备 39 个语言市场的本地化占位": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تم تجهيز 39 فتحة محلية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -9765,16 +9759,22 @@
             "value": "已準備 39 種語言市場的在地化佔位"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已準備 39 種語言市場的在地化佔位"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "39 lokalitetsplasser er forberedt"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تجهيز 39 فتحة محلية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "39 locale slots are prepared"
           }
         }
       }
@@ -9782,12 +9782,6 @@
     "已完成这次 24 小时见证。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هذه الشهادة على مدار 24 ساعة كاملة."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -10004,16 +9998,22 @@
             "value": "已完成這次 24 小時見證。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已完成這次 24 小時見證。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Dette 24-timers vitnet er komplett."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه الشهادة على مدار 24 ساعة كاملة."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This 24-hour witness is complete."
           }
         }
       }
@@ -10021,12 +10021,6 @@
     "已归档": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مؤرشف"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -10243,28 +10237,28 @@
             "value": "已歸檔"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已歸檔"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Arkivert"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤرشف"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archived"
           }
         }
       }
     },
     "已添加视频": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تمت إضافة الفيديو"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -10481,28 +10475,28 @@
             "value": "已添加視頻"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已添加視頻"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Video lagt til"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت إضافة الفيديو"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video Added"
           }
         }
       }
     },
     "开始": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يبدأ"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -10719,13 +10713,19 @@
             "value": "開始"
           }
         },
-        "zh-HK": {
+        "no": {
           "stringUnit": {
             "state": "translated",
-            "value": "開始"
+            "value": "Start"
           }
         },
-        "no": {
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبدأ"
+          }
+        },
+        "en-CA": {
           "stringUnit": {
             "state": "translated",
             "value": "Start"
@@ -10735,12 +10735,6 @@
     },
     "归档复盘提示": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مطالبات مراجعة الأرشيف"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -10957,28 +10951,28 @@
             "value": "歸檔複盤提示"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歸檔複盤提示"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Forespørsler om arkivgjennomgang"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مطالبات مراجعة الأرشيف"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive review prompts"
           }
         }
       }
     },
     "归档时生成复盘提示": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إنشاء مطالبات المراجعة عند الأرشفة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -11195,28 +11189,28 @@
             "value": "歸檔時產生複盤提示"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歸檔時產生複盤提示"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Opprett forespørsler om gjennomgang ved arkivering"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء مطالبات المراجعة عند الأرشفة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create review prompts when archiving"
           }
         }
       }
     },
     "归档本条许愿视频": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أرشفة هذه الرغبة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -11433,16 +11427,22 @@
             "value": "歸檔本條許願視頻"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歸檔本條許願視頻"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Arkiver dette ønsket"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرشفة هذه الرغبة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive This Wish"
           }
         }
       }
@@ -11450,12 +11450,6 @@
     "当前命盘": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابراج الحالية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -11672,28 +11666,28 @@
             "value": "當前命盤"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "當前命盤"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "gjeldende horoskop"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابراج الحالية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "current horoscope"
           }
         }
       }
     },
     "当前愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الرغبة الحالية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -11910,16 +11904,22 @@
             "value": "目前願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Nåværende ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرغبة الحالية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Wish"
           }
         }
       }
@@ -11927,12 +11927,6 @@
     "当愿望出现时，你通常会怎么开始？": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عندما تنشأ الرغبة، كيف تبدأ عادة؟"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -12149,16 +12143,22 @@
             "value": "當願望出現時，你通常會怎麼開始？"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "當願望出現時，你通常會怎麼開始？"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Når et ønske dukker opp, hvordan begynner du vanligvis?"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عندما تنشأ الرغبة، كيف تبدأ عادة؟"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When a desire arises, how do you usually begin?"
           }
         }
       }
@@ -12166,12 +12166,6 @@
     "影像墙": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "جدار الفيديو"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -12388,28 +12382,28 @@
             "value": "影像牆"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "影像牆"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "videovegg"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جدار الفيديو"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "video wall"
           }
         }
       }
     },
     "心愿性格问卷": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمنى مسابقة الشخصية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -12626,16 +12620,22 @@
             "value": "心願性格問卷"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "心願性格問卷"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønskepersonlighetsquiz"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتمنى مسابقة الشخصية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Personality Quiz"
           }
         }
       }
@@ -12643,12 +12643,6 @@
     "性格命盘": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مخطط الشخصية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -12865,28 +12859,28 @@
             "value": "性格命盤"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "性格命盤"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Personlighetskart"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخطط الشخصية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personality chart"
           }
         }
       }
     },
     "性格问卷": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "شخصية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -13103,16 +13097,22 @@
             "value": "性格問卷"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "性格問卷"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Personlighet"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شخصية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personality"
           }
         }
       }
@@ -13120,12 +13120,6 @@
     "总愿望": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الرغبة الكاملة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -13342,28 +13336,28 @@
             "value": "總願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "總願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "totalt ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرغبة الكاملة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total desire"
           }
         }
       }
     },
     "愿望、照片和问卷只保存在本机": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تبقى الرغبات والصور وإجابات الاختبار على الجهاز"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -13580,28 +13574,28 @@
             "value": "願望、照片和問卷只保存在本機"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望、照片和問卷只保存在本機"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønsker, bilder og quizsvar forblir på enheten"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبقى الرغبات والصور وإجابات الاختبار على الجهاز"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wishes, photos, and quiz answers stay on device"
           }
         }
       }
     },
     "愿望24小时": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ساعة الأمنيات: أنا بعد 24س"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -13812,12 +13806,6 @@
             "value": "Đồng hồ ước: tôi sau 24h"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望時鐘-遇見24小時後的自己"
-          }
-        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -13829,18 +13817,24 @@
             "state": "translated",
             "value": "願望時鐘-遇見24小時後的自己"
           }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
+          }
         }
       }
     },
     "愿望倒计时完成": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمنى اكتمال العد التنازلي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -14057,16 +14051,22 @@
             "value": "願望倒數完成"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望倒數完成"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Nedtellingen er fullført"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتمنى اكتمال العد التنازلي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish countdown complete"
           }
         }
       }
@@ -14074,12 +14074,6 @@
     "愿望复盘": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مراجعة الرغبة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -14296,28 +14290,28 @@
             "value": "願望複盤"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望複盤"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "ønsker anmeldelse"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة الرغبة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wish review"
           }
         }
       }
     },
     "愿望标题": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عنوان الرغبة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -14534,28 +14528,28 @@
             "value": "願望標題"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望標題"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønsketittel"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عنوان الرغبة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Title"
           }
         }
       }
     },
     "愿望档案馆": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أرشيف الرغبات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -14772,28 +14766,28 @@
             "value": "願望檔案館"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望檔案館"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønskearkiv"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرشيف الرغبات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Archive"
           }
         }
       }
     },
     "愿望类型": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نوع الرغبه"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -15010,16 +15004,22 @@
             "value": "願望類型"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望類型"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønsketype"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوع الرغبه"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Type"
           }
         }
       }
@@ -15027,12 +15027,6 @@
     "我提前结束了这次 24 小时见证。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لقد أنهيت هذه الشهادة التي دامت 24 ساعة مبكرًا."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -15249,16 +15243,22 @@
             "value": "我提前結束了這次 24 小時見證。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "我提前結束了這次 24 小時見證。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Jeg avsluttet dette 24-timers vitnet tidlig."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لقد أنهيت هذه الشهادة التي دامت 24 ساعة مبكرًا."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I ended this 24-hour witness early."
           }
         }
       }
@@ -15266,12 +15266,6 @@
     "我的愿望「\\(title)」完成了一段 24 小时倒计时。\\(proofNote)": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أمنيتي \"\\(title)\" أكملت العد التنازلي لمدة 24 ساعة. \\(proofNote)"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -15488,16 +15482,22 @@
             "value": "我的願望「\\(title)」完成了一段 24 小時倒數。 \\(proofNote)"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "我的願望「\\(title)」完成了一段 24 小時倒數。 \\(proofNote)"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Mitt ønske \"\\(title)\" fullførte en 24-timers nedtelling. \\(proofNote)"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمنيتي \"\\(title)\" أكملت العد التنازلي لمدة 24 ساعة. \\(proofNote)"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My wish \"\\(title)\" completed a 24-hour countdown. \\(proofNote)"
           }
         }
       }
@@ -15505,12 +15505,6 @@
     "我能突破": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أستطيع اختراق"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -15727,16 +15721,22 @@
             "value": "我能突破"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "我能突破"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "jeg kan bryte gjennom"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أستطيع اختراق"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "i can break through"
           }
         }
       }
@@ -15744,12 +15744,6 @@
     "抓机会": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اغتنم الفرصة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -15966,16 +15960,22 @@
             "value": "抓機會"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "抓機會"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "grip muligheten"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اغتنم الفرصة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "seize the opportunity"
           }
         }
       }
@@ -15983,12 +15983,6 @@
     "数据不上传": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لا يتم تحميل البيانات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -16205,28 +16199,28 @@
             "value": "數據不上傳"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "數據不上傳"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Data lastes ikke opp"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يتم تحميل البيانات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data is not uploaded"
           }
         }
       }
     },
     "新建愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رغبة جديدة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -16443,16 +16437,22 @@
             "value": "新願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Nytt ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رغبة جديدة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Wish"
           }
         }
       }
@@ -16460,12 +16460,6 @@
     "日本語": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اليابانية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -16682,16 +16676,22 @@
             "value": "日本語"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "日本語"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "japansk"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليابانية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japanese"
           }
         }
       }
@@ -16699,12 +16699,6 @@
     "时机会来": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "سوف يأتي الوقت"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -16921,28 +16915,28 @@
             "value": "時機會來"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "時機會來"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Tiden kommer"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سوف يأتي الوقت"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The time will come"
           }
         }
       }
     },
     "显示方式": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وضع العرض"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -17159,28 +17153,28 @@
             "value": "顯示方式"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示方式"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Visningsmodus"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضع العرض"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View Mode"
           }
         }
       }
     },
     "暂无归档愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لا توجد رغبات مؤرشفة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -17397,16 +17391,22 @@
             "value": "暫無歸檔願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "暫無歸檔願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ingen arkiverte ønsker"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد رغبات مؤرشفة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No archived wishes"
           }
         }
       }
@@ -17414,12 +17414,6 @@
     "未命名愿望": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رغبة غير مسماة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -17636,28 +17630,28 @@
             "value": "未命名願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未命名願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "ikke navngitt ønske"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رغبة غير مسماة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unnamed wish"
           }
         }
       }
     },
     "未来的自己": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المستقبل الذاتي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -17874,16 +17868,22 @@
             "value": "未來的自己"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未來的自己"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Fremtidens Selv"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المستقبل الذاتي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Future Self"
           }
         }
       }
@@ -17891,12 +17891,6 @@
     "本机隐私": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الخصوصية الأصلية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -18113,16 +18107,22 @@
             "value": "本機隱私"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本機隱私"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "innfødt personvern"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخصوصية الأصلية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "native privacy"
           }
         }
       }
@@ -18130,12 +18130,6 @@
     "机遇": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فرصة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -18352,28 +18346,28 @@
             "value": "機遇"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "機遇"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "anledning"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فرصة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "opportunity"
           }
         }
       }
     },
     "档案馆": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أرشيف"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -18590,16 +18584,22 @@
             "value": "檔案館"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檔案館"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Arkiv"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرشيف"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive"
           }
         }
       }
@@ -18607,12 +18607,6 @@
     "生活愿望": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رغبات الحياة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -18829,28 +18823,28 @@
             "value": "生活願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "生活願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "livsønsker"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رغبات الحياة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "life wishes"
           }
         }
       }
     },
     "相册": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "صور"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -19067,28 +19061,28 @@
             "value": "相簿"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "相簿"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Bilder"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صور"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos"
           }
         }
       }
     },
     "相册导入": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "استيراد من الصور"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -19305,16 +19299,22 @@
             "value": "相簿導入"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "相簿導入"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Importer fra bilder"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد من الصور"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import from Photos"
           }
         }
       }
@@ -19322,12 +19322,6 @@
     "立刻做": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "افعل ذلك على الفور"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -19544,16 +19538,22 @@
             "value": "立刻做"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "立刻做"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "gjør det umiddelbart"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افعل ذلك على الفور"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "do it immediately"
           }
         }
       }
@@ -19561,12 +19561,6 @@
     "简体中文": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الصينية المبسطة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -19783,28 +19777,28 @@
             "value": "簡體中文"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "簡體中文"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Forenklet kinesisk"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصينية المبسطة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simplified Chinese"
           }
         }
       }
     },
     "给 24 小时后的自己留一句话": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اترك ملاحظة لنفسك بعد 24 ساعة من الآن"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -20021,16 +20015,22 @@
             "value": "給 24 小時後的自己留一句話"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "給 24 小時後的自己留一句話"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Legg igjen en melding til deg selv 24 timer fra nå"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اترك ملاحظة لنفسك بعد 24 ساعة من الآن"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave a note for your self 24 hours from now"
           }
         }
       }
@@ -20038,12 +20038,6 @@
     "繁體中文": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الصينية التقليدية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -20260,28 +20254,28 @@
             "value": "繁體中文"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "繁體中文"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Tradisjonell kinesisk"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصينية التقليدية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traditional Chinese"
           }
         }
       }
     },
     "自拍": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "صورة شخصية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -20498,13 +20492,19 @@
             "value": "自拍"
           }
         },
-        "zh-HK": {
+        "no": {
           "stringUnit": {
             "state": "translated",
-            "value": "自拍"
+            "value": "Selfie"
           }
         },
-        "no": {
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صورة شخصية"
+          }
+        },
+        "en-CA": {
           "stringUnit": {
             "state": "translated",
             "value": "Selfie"
@@ -20514,12 +20514,6 @@
     },
     "自拍录像许愿，倒计时见证": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رغبات صورة شخصية مع العد التنازلي لمدة 24 ساعة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -20736,28 +20730,28 @@
             "value": "自拍錄影許願，倒數見證"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自拍錄影許願，倒數見證"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Selfie-ønsker med 24-timers nedtelling"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رغبات صورة شخصية مع العد التنازلي لمدة 24 ساعة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selfie wishes with a 24-hour countdown"
           }
         }
       }
     },
     "自拍或证据": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "صورة شخصية أو إثبات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -20974,28 +20968,28 @@
             "value": "自拍或證據"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自拍或證據"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Selfie eller bevis"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صورة شخصية أو إثبات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selfie or Proof"
           }
         }
       }
     },
     "自拍视频": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فيديو سيلفي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -21212,16 +21206,22 @@
             "value": "自拍影片"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自拍影片"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Selfie-video"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فيديو سيلفي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selfie Video"
           }
         }
       }
@@ -21229,12 +21229,6 @@
     "行动会变": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "سوف تتغير الإجراءات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -21451,16 +21445,22 @@
             "value": "行動會變"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行動會變"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Handlinger vil endres"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سوف تتغير الإجراءات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actions will change"
           }
         }
       }
@@ -21468,12 +21468,6 @@
     "要勇敢": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "كن شجاعا"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -21690,28 +21684,28 @@
             "value": "要勇敢"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "要勇敢"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "vær modig"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كن شجاعا"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "be brave"
           }
         }
       }
     },
     "许愿影像": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمنى وسائل الإعلام"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -21928,28 +21922,28 @@
             "value": "許願影像"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "許願影像"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ønske Media"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتمنى وسائل الإعلام"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Media"
           }
         }
       }
     },
     "设置": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إعدادات"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -22166,28 +22160,28 @@
             "value": "設定"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "設定"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Innstillinger"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعدادات"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
           }
         }
       }
     },
     "语言市场": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "سوق اللغة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -22404,16 +22398,22 @@
             "value": "語言市場"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語言市場"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "språkmarkedet"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سوق اللغة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "language market"
           }
         }
       }
@@ -22421,12 +22421,6 @@
     "财运机遇": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الفرص المالية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -22643,16 +22637,22 @@
             "value": "財運機遇"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "財運機遇"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "økonomiske muligheter"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرص المالية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "financial opportunities"
           }
         }
       }
@@ -22660,12 +22660,6 @@
     "财运机遇型": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نوع الحظ المالي"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -22882,16 +22876,22 @@
             "value": "財運機遇型"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "財運機遇型"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Finansiell flaks type"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوع الحظ المالي"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financial luck type"
           }
         }
       }
@@ -22899,12 +22899,6 @@
     "身心健康": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الصحة الجسدية والعقلية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -23121,28 +23115,28 @@
             "value": "身心健康"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "身心健康"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "fysisk og psykisk helse"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصحة الجسدية والعقلية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "physical and mental health"
           }
         }
       }
     },
     "还没有正在倒计时的愿望": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لا يوجد العد التنازلي للرغبات النشطة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -23359,16 +23353,22 @@
             "value": "還沒有正在倒數計時的願望"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "還沒有正在倒數計時的願望"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Ingen aktiv nedtelling av ønsker"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد العد التنازلي للرغبات النشطة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No active wish countdown"
           }
         }
       }
@@ -23376,12 +23376,6 @@
     "这 24 小时是最温柔的见证。愿你从容迈步，去实现它。": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "كانت هذه الـ 24 ساعة الشاهد الأكثر رقة. نرجو أن تتخذ الخطوات بهدوء لتحقيق ذلك."
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -23598,16 +23592,22 @@
             "value": "這 24 小時是最溫柔的見證。願你從容邁步，去實現它。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "這 24 小時是最溫柔的見證。願你從容邁步，去實現它。"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Disse 24 timene var det ømmeste vitnet. Måtte du ta skritt rolig for å oppnå det."
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كانت هذه الـ 24 ساعة الشاهد الأكثر رقة. نرجو أن تتخذ الخطوات بهدوء لتحقيق ذلك."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These 24 hours were the most tender witness. May you take steps calmly to achieve it."
           }
         }
       }
@@ -23615,12 +23615,6 @@
     "这次愿望更像哪种能量？": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ما نوع الطاقة التي تبدو عليها هذه الرغبة؟"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -23837,16 +23831,22 @@
             "value": "這次願望更像哪一種能量？"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "這次願望更像哪一種能量？"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Hva slags energi ser dette ønsket ut?"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما نوع الطاقة التي تبدو عليها هذه الرغبة؟"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What kind of energy does this wish look like?"
           }
         }
       }
@@ -23854,12 +23854,6 @@
     "遇到阻力时，你更容易相信什么？": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ما الذي يسهل عليك تصديقه عندما تواجه مقاومة؟"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -24076,16 +24070,22 @@
             "value": "遇到阻力時，你更容易相信什麼？"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "遇到阻力時，你更容易相信什麼？"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Hva er det lettere for deg å tro når du møter motstand?"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما الذي يسهل عليك تصديقه عندما تواجه مقاومة؟"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is it easier for you to believe when you encounter resistance?"
           }
         }
       }
@@ -24093,12 +24093,6 @@
     "遇见好运": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تلبية حظا سعيدا"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -24315,28 +24309,28 @@
             "value": "遇見好運"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "遇見好運"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "møt lykke til"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تلبية حظا سعيدا"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "meet good luck"
           }
         }
       }
     },
     "隐私": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "خصوصية"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -24553,16 +24547,22 @@
             "value": "隱私"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隱私"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "privatliv"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خصوصية"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "privacy"
           }
         }
       }
@@ -24570,12 +24570,6 @@
     "静谧": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هادئ"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -24792,16 +24786,22 @@
             "value": "靜謐"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "靜謐"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "stille"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هادئ"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "quiet"
           }
         }
       }
@@ -24809,12 +24809,6 @@
     "静谧宿命型": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نوع قاتل هادئ"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -25031,16 +25025,22 @@
             "value": "靜謐宿命型"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "靜謐宿命型"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Stillegående fatalistisk type"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوع قاتل هادئ"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quiet fatalistic type"
           }
         }
       }
@@ -25048,12 +25048,6 @@
     "香港繁體中文": {
       "extractionState": "stale",
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الصينية التقليدية (هونج كونج)"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -25270,28 +25264,28 @@
             "value": "香港繁體中文"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "香港繁體中文"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Tradisjonell kinesisk (Hong Kong)"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصينية التقليدية (هونج كونج)"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traditional Chinese (Hong Kong)"
           }
         }
       }
     },
     "截图愿望标题": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عنوان رغبة لقطة الشاشة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -25508,28 +25502,28 @@
             "value": "截圖願望標題"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖願望標題"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "skjermbilde ønsketittel"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عنوان رغبة لقطة الشاشة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "screenshot wish title"
           }
         }
       }
     },
     "截图愿望说明": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وصف رغبة لقطة الشاشة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -25746,28 +25740,28 @@
             "value": "截圖願望說明"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖願望說明"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbilde ønskebeskrivelse"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وصف رغبة لقطة الشاشة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot wish description"
           }
         }
       }
     },
     "截图复盘提示": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نصائح لمراجعة لقطة الشاشة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -25984,28 +25978,28 @@
             "value": "截圖複盤提示"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖複盤提示"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Tips for gjennomgang av skjermbilder"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نصائح لمراجعة لقطة الشاشة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot review tips"
           }
         }
       }
     },
     "截图归档标题一": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أرشيف لقطة الشاشة العنوان الأول"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -26222,28 +26216,28 @@
             "value": "截圖歸檔標題一"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔標題一"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbildearkivtittel en"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرشيف لقطة الشاشة العنوان الأول"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot archive title one"
           }
         }
       }
     },
     "截图归档说明一": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعليمات أرشفة لقطة الشاشة 1"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -26460,28 +26454,28 @@
             "value": "截圖歸檔說明一"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔說明一"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbilde Arkiveringsinstruksjoner 1"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعليمات أرشفة لقطة الشاشة 1"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot Archiving Instructions 1"
           }
         }
       }
     },
     "截图归档复盘一": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مراجعة أرشيف لقطة الشاشة واحدة"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -26698,28 +26692,28 @@
             "value": "截圖歸檔複盤一"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔複盤一"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbilde arkiv gjennomgang en"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة أرشيف لقطة الشاشة واحدة"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot archive review one"
           }
         }
       }
     },
     "截图归档标题二": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أرشيف لقطة الشاشة العنوان الثاني"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -26936,28 +26930,28 @@
             "value": "截圖歸檔標題二"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔標題二"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbildearkiv tittel to"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرشيف لقطة الشاشة العنوان الثاني"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot archive title two"
           }
         }
       }
     },
     "截图归档说明二": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعليمات أرشفة لقطة الشاشة 2"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -27174,28 +27168,28 @@
             "value": "截圖歸檔說明二"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔說明二"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbildearkiveringsinstruksjoner 2"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعليمات أرشفة لقطة الشاشة 2"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot Archiving Instructions 2"
           }
         }
       }
     },
     "截图归档复盘二": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مراجعة أرشيف لقطة الشاشة 2"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -27412,28 +27406,28 @@
             "value": "截圖歸檔複盤二"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "截圖歸檔複盤二"
-          }
-        },
         "no": {
           "stringUnit": {
             "state": "translated",
             "value": "Skjermbildearkivgjennomgang 2"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة أرشيف لقطة الشاشة 2"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot archive review 2"
           }
         }
       }
     },
     "愿望时钟-遇见24小时后的自己": {
       "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ساعة الأمنيات: أنا بعد 24س"
-          }
-        },
         "ca": {
           "stringUnit": {
             "state": "translated",
@@ -27644,12 +27638,6 @@
             "value": "Đồng hồ ước: tôi sau 24h"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "願望時鐘-遇見24小時後的自己"
-          }
-        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -27660,6 +27648,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "願望時鐘-遇見24小時後的自己"
+          }
+        },
+        "ar-SA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعة الأمنيات: أنا بعد 24س"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wish Clock: 24h Self"
           }
         }
       }

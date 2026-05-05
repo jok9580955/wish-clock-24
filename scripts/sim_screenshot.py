@@ -131,7 +131,7 @@ def capture_locale(device_udid: str, app_path: Path, locale: str, output_root: P
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--locales", default="zh-Hans,en-US,ja,ar")
+    parser.add_argument("--locales", default="zh-Hans,en-US,ja,ar-SA")
     parser.add_argument("--iphone", default="iPhone 17 Pro Max")
     parser.add_argument("--ipad", default="iPad Pro 13-inch (M5)")
     parser.add_argument("--output", default="fastlane/screenshots")

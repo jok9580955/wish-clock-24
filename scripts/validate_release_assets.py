@@ -6,13 +6,14 @@ from urllib.parse import urlparse
 
 EXPECTED_LOCALE_COUNT = 39
 EXPECTED_LOCALES = [
-    "ar",
+    "ar-SA",
     "ca",
     "cs",
     "da",
     "de-DE",
     "el",
     "en-AU",
+    "en-CA",
     "en-GB",
     "en-US",
     "es-ES",
@@ -42,7 +43,6 @@ EXPECTED_LOCALES = [
     "tr",
     "uk",
     "vi",
-    "zh-HK",
     "zh-Hans",
     "zh-Hant",
 ]

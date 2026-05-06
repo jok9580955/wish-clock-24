@@ -1,4 +1,5 @@
 require "shellwords"
+require "rbconfig"
 
 default_platform(:ios)
 
@@ -74,13 +75,23 @@ platform :ios do
   desc "Upload localized App Store screenshots only"
   lane :uppic do
     repo_sh("python3 scripts/validate_release_assets.py --require-screenshots")
+    selected_locales = ENV.fetch("SCREENSHOT_LOCALES", "").split(",").map(&:strip).reject(&:empty?)
+    unless selected_locales.empty?
+      locale_args = selected_locales.map(&:shellescape).join(" ")
+      threads = ENV.fetch("DIRECT_SCREENSHOT_THREADS", "2").shellescape
+      timeout = ENV.fetch("DIRECT_SCREENSHOT_VERIFY_TIMEOUT", "180").shellescape
+      ruby = RbConfig.ruby.shellescape
+      repo_sh("DIRECT_SCREENSHOT_THREADS=#{threads} DIRECT_SCREENSHOT_VERIFY_TIMEOUT=#{timeout} #{ruby} scripts/upload_screenshots_direct.rb #{locale_args}")
+      next
+    end
+
     deliver(
       api_key: asc_api_key,
       app_identifier: APP_IDENTIFIER,
       screenshots_path: "fastlane/screenshots",
       skip_metadata: true,
       skip_binary_upload: true,
-      overwrite_screenshots: true,
+      overwrite_screenshots: ENV.fetch("SCREENSHOT_OVERWRITE", "true") != "false",
       submit_for_review: false,
       run_precheck_before_submit: false,
       precheck_include_in_app_purchases: false,
